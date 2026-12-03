@@ -1,0 +1,11 @@
+{
+	"folders": [
+		{
+			"name": "S_Machine_Learning",
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "MindScore_AI_Frontend"
+	}
+}
